@@ -70,7 +70,7 @@ def inline(text: str) -> str:
     return text
 
 
-def md_to_html(src: str) -> str:
+def md_to_html(src: str, up: str = "") -> str:
     out: list[str] = []
     lines = src.split("\n")
     i = 0
@@ -115,6 +115,19 @@ def md_to_html(src: str) -> str:
         if re.match(r"^(-{3,}|\*{3,})$", stripped):
             flush_para()
             out.append("<hr>")
+            i += 1
+            continue
+
+        m = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)$", stripped)
+        if m:
+            flush_para()
+            alt, src_path = m.group(1), m.group(2)
+            url = src_path if src_path.startswith(("http://", "https://")) else up + src_path
+            cap = f"<figcaption>{inline(alt)}</figcaption>" if alt else ""
+            out.append(
+                f'<figure><img src="{html.escape(url, quote=True)}" '
+                f'alt="{html.escape(alt, quote=True)}">{cap}</figure>'
+            )
             i += 1
             continue
 
@@ -250,7 +263,7 @@ def build() -> int:
             "summary": meta.get("summary", ""),
             "tags": meta.get("tags", []),
             "draft": str(meta.get("draft", "")).lower() in {"true", "yes", "1"},
-            "html": md_to_html(body),
+            "html": md_to_html(body, up="../"),
             "source": path,
         })
 

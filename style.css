@@ -13,6 +13,27 @@
   --mono: "DejaVu Sans Mono", "Bitstream Vera Sans Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
+figure {
+  margin: 2.2rem 0;
+}
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f7f4ee;
+}
+
+figcaption {
+  margin-top: .7rem;
+  font-size: .85rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #14130f;
