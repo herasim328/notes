@@ -2,27 +2,27 @@
 <rss version="2.0">
 <channel>
   <title>Журнал наблюдений</title>
-  <link>https://sigorzz.github.io/notes</link>
+  <link>https://herasim228.github.io/notes</link>
   <description>Заметки о железе, коде и цифрах, которые врут</description>
   <language>ru</language>
   <item>
     <title>Почему load average врёт на дешёвых Android-боксах</title>
-    <link>https://sigorzz.github.io/notes/p/load-average-android.html</link>
-    <guid isPermaLink="true">https://sigorzz.github.io/notes/p/load-average-android.html</guid>
+    <link>https://herasim228.github.io/notes/p/load-average-android.html</link>
+    <guid isPermaLink="true">https://herasim228.github.io/notes/p/load-average-android.html</guid>
     <pubDate>2026-12-02T09:00:00+00:00</pubDate>
     <description>Машина простаивает, а uptime показывает 2.3 из 4. Причина — не нагрузка, а вендорный поток видеодекодера, который вечно висит в непрерываемом ожидании.</description>
   </item>
   <item>
     <title>MCP против CLI: где теряются сорок раз</title>
-    <link>https://sigorzz.github.io/notes/p/mcp-vs-cli.html</link>
-    <guid isPermaLink="true">https://sigorzz.github.io/notes/p/mcp-vs-cli.html</guid>
+    <link>https://herasim228.github.io/notes/p/mcp-vs-cli.html</link>
+    <guid isPermaLink="true">https://herasim228.github.io/notes/p/mcp-vs-cli.html</guid>
     <pubDate>2026-11-30T09:00:00+00:00</pubDate>
     <description>Два независимых замера 2026 года сходятся в одном — интерфейс агента стоит токенов, а полнота каталога инструментов важнее способностей модели.</description>
   </item>
   <item>
     <title>Старый телефон как сервер: что в этом верно</title>
-    <link>https://sigorzz.github.io/notes/p/old-phone-as-server.html</link>
-    <guid isPermaLink="true">https://sigorzz.github.io/notes/p/old-phone-as-server.html</guid>
+    <link>https://herasim228.github.io/notes/p/old-phone-as-server.html</link>
+    <guid isPermaLink="true">https://herasim228.github.io/notes/p/old-phone-as-server.html</guid>
     <pubDate>2026-11-28T09:00:00+00:00</pubDate>
     <description>Совет из сети — «поставь Termux на пылящийся Android и получи сервер лучше Raspberry Pi». Половина правды; вторая половина стоит дороже, чем кажется.</description>
   </item>
