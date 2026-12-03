@@ -19,7 +19,7 @@ OUT_POSTS = ROOT / "p"
 
 SITE_TITLE = "Журнал наблюдений"
 SITE_SUBTITLE = "Заметки о железе, коде и цифрах, которые врут"
-SITE_URL = "https://herasim228.github.io/notes"
+SITE_URL = "https://herasim328.github.io/notes"
 AUTHOR = "Герасим"
 
 
